@@ -1,6 +1,6 @@
 // Offline shell. Only this site's own files are kept; nothing from anyone's computer ever passes through here.
 // VERSION and FILES are written by scripts/stamp.mjs.
-const VERSION = "85eff9deda4d";
+const VERSION = "901a82d849bb";
 const FILES = ["/app/app.css","/app/app.js","/app/bridge.js","/app/demo.js","/app/","/app/qr.js","/app/terminal.js","/apple-touch-icon.png","/base.css","/icon-192.png","/icon-512.png","/","/install.js","/landing.css","/landing.js","/manifest.webmanifest","/release.json","/vendor/addon-fit.js","/vendor/archivo.woff2","/vendor/jsqr.js","/vendor/plex-mono-400.woff2","/vendor/plex-mono-600.woff2","/vendor/xterm.css","/vendor/xterm.js"];
 
 self.addEventListener("install", (e) => {
