@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Bkjr console</title>
+<meta name="description" content="Your terminals, AI tools and usage, from any device.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' https: wss: http://localhost:* http://127.0.0.1:* ws://localhost:* ws://127.0.0.1:*; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bkjr">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/icon-192.png">
+<link rel="stylesheet" href="/vendor/xterm.css">
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/app/app.css">
+<script type="module" src="/app/app.js"></script>
+<script type="module" src="/install.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/">Bkjr</a>
+  <button type="button" class="computer" id="computer" aria-haspopup="dialog"><span class="lamp" id="lamp"></span><span id="computer-name">No computer</span></button>
+  <nav class="tabs" aria-label="Views">
+    <a href="#terminals">Terminals</a>
+    <a href="#apps">Apps</a>
+    <a href="#usage">Usage</a>
+  </nav>
+  <button type="button" class="btn quiet" data-install>Install app</button>
+</header>
+<p class="notice" id="notice" role="status" hidden></p>
+<main id="main" tabindex="-1"><noscript>Bkjr needs JavaScript turned on.</noscript></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

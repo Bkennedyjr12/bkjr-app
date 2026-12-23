@@ -1,0 +1,48 @@
+{
+  "id": "/app/",
+  "name": "Bkjr",
+  "short_name": "Bkjr",
+  "description": "Your terminals, AI tools and usage, from any device.",
+  "start_url": "/app/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "categories": [
+    "productivity",
+    "developer",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Terminals",
+      "url": "/app/#terminals"
+    },
+    {
+      "name": "Apps",
+      "url": "/app/#apps"
+    },
+    {
+      "name": "Usage",
+      "url": "/app/#usage"
+    }
+  ]
+}
